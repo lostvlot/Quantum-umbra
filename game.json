@@ -1,0 +1,9 @@
+{
+  "name": "Project Quantum Umbra: The Infinite Dead",
+  "shortName": "Quantum Zombies",
+  "version": "4.8.0",
+  "entry": "index.html",
+  "engine": "three 0.188.0",
+  "freemilkCompat": true,
+  "orientation": "landscape"
+}

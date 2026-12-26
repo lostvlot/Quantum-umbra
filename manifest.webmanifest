@@ -1,0 +1,14 @@
+{
+  "name": "Project Quantum Umbra: The Infinite Dead",
+  "short_name": "Quantum Zombies",
+  "description": "Survive escalating waves of the infected in an abandoned underground research complex.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#071016",
+  "theme_color": "#071016",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
